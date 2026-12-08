@@ -1,5 +1,7 @@
 # Between Worlds — Parsa & Zeinab
 
+Third anniversary edition.
+
 A self-contained, playable 2D pixel-art browser adventure. This repository is an independent edition. The companion is a white swan; narrative language: Persian.
 
 ## Play
